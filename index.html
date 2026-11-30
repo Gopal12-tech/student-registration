@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Student Registration Form</title>
+  <meta name="description" content="Register for a course: name, email, mobile, course, gender and password." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Student Registration</h1>
+
+    <form id="form" novalidate>
+      <label for="name">Full name</label>
+      <input id="name" name="name" type="text" maxlength="100" autocomplete="name" />
+      <p class="error" id="name-error"></p>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" maxlength="255" autocomplete="email" />
+      <p class="error" id="email-error"></p>
+
+      <label for="mobile">Mobile number</label>
+      <input id="mobile" name="mobile" type="tel" inputmode="numeric" maxlength="10" autocomplete="tel" />
+      <p class="error" id="mobile-error"></p>
+
+      <label for="course">Course</label>
+      <select id="course" name="course">
+        <option value="">Select a course</option>
+        <option>Computer Science</option>
+        <option>Information Technology</option>
+        <option>Electronics</option>
+        <option>Mechanical</option>
+        <option>Business Administration</option>
+      </select>
+      <p class="error" id="course-error"></p>
+
+      <fieldset>
+        <legend>Gender</legend>
+        <div class="radios">
+          <label><input type="radio" name="gender" value="Male" /> Male</label>
+          <label><input type="radio" name="gender" value="Female" /> Female</label>
+          <label><input type="radio" name="gender" value="Other" /> Other</label>
+        </div>
+        <p class="error" id="gender-error"></p>
+      </fieldset>
+
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" autocomplete="new-password" />
+      <p class="error" id="password-error"></p>
+
+      <label for="confirmPassword">Confirm password</label>
+      <input id="confirmPassword" name="confirmPassword" type="password" autocomplete="new-password" />
+      <p class="error" id="confirmPassword-error"></p>
+
+      <button type="submit">Register</button>
+    </form>
+
+    <div class="success" id="success" role="status" hidden>
+      <h2>Registration successful!</h2>
+      <p id="success-message"></p>
+      <button id="again" type="button">Register another student</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
